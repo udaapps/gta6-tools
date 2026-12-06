@@ -157,6 +157,12 @@ export default function RootLayout({
                 RTX 3060 12GB
               </Link>
               <Link
+                href="/can-i-run/rtx-3060-ti"
+                className="px-2.5 py-1 rounded bg-slate-900 text-slate-300 hover:text-cyan-400"
+              >
+                RTX 3060 Ti
+              </Link>
+              <Link
                 href="/can-i-run/rtx-4070-super"
                 className="px-2.5 py-1 rounded bg-slate-900 text-slate-300 hover:text-cyan-400"
               >
@@ -169,6 +175,12 @@ export default function RootLayout({
                 RX 7800 XT 16GB
               </Link>
               <Link
+                href="/can-i-run/rx-6700-xt"
+                className="px-2.5 py-1 rounded bg-slate-900 text-slate-300 hover:text-cyan-400"
+              >
+                RX 6700 XT 12GB
+              </Link>
+              <Link
                 href="/can-i-run/rx-6600"
                 className="px-2.5 py-1 rounded bg-slate-900 text-slate-300 hover:text-cyan-400"
               >
@@ -179,18 +191,6 @@ export default function RootLayout({
                 className="px-2.5 py-1 rounded bg-slate-900 text-slate-300 hover:text-cyan-400"
               >
                 GTX 1650 4GB
-              </Link>
-              <Link
-                href="/can-i-run/rtx-4060-laptop"
-                className="px-2.5 py-1 rounded bg-slate-900 text-slate-300 hover:text-cyan-400"
-              >
-                RTX 4060 Laptop
-              </Link>
-              <Link
-                href="/can-i-run/steam-deck-oled"
-                className="px-2.5 py-1 rounded bg-slate-900 text-slate-300 hover:text-cyan-400"
-              >
-                Steam Deck OLED
               </Link>
             </div>
           </nav>
