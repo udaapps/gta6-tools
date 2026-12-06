@@ -1,9 +1,9 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 import { GPUS_DATA } from "@/data/gpus";
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://www.gta6specs.online";
-  const lastUpdated = "2026-11-18";
+export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = "https://gta6specs.online";
+  const lastUpdated = "2026-12-06";
 
   // Static Pages
   const staticPages: MetadataRoute.Sitemap = [
@@ -15,7 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ];
 
-  // Dynamic GPU Benchmark Pages (SEO Pages for all 30+ GPUs)
+  // Dynamic GPU Benchmark Pages (All 30+ GPUs)
   const gpuPages: MetadataRoute.Sitemap = GPUS_DATA.map((gpu) => ({
     url: `${baseUrl}/can-i-run/${gpu.slug}`,
     lastModified: lastUpdated,
